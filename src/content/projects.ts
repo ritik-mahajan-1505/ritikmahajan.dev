@@ -85,7 +85,8 @@ export const projects: ProjectSummary[] = [
     downloads: {
       intro: "Install Interview-Pilot-AI on the computer you\u2019ll use for the interview. You\u2019ll also need an API key from OpenAI or Groq.",
       options: [
-        { platform: "Windows", format: "Installer (.exe)", arch: "x64 \u00b7 ARM64 \u00b7 32-bit", requirement: "Windows 10 or 11; one installer for every architecture" },
+        { platform: "Windows", format: "Installer (.exe)", arch: "x64 \u00b7 ARM64 \u00b7 32-bit", requirement: "Windows 10 or 11; one installer for every architecture",
+          href: "https://github.com/ritik-mahajan-1505/interview-pilot-ai-releases/releases/latest/download/interview-pilot-ai-windows.exe" },
         { platform: "macOS", format: "Apple Silicon (.dmg)", arch: "arm64", requirement: "M-series Macs" },
         { platform: "macOS", format: "Intel (.dmg)", arch: "x64", requirement: "Intel Macs" },
         { platform: "Linux", format: "Debian package (.deb)", arch: "x64", requirement: "Ubuntu, Debian and derivatives" },

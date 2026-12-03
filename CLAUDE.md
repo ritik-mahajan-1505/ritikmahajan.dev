@@ -17,7 +17,7 @@ npx wrangler@4 dev  # serve dist/ exactly as production does (SPA fallback + _he
 npm run deploy    # build, then `npx wrangler@4 deploy`: this goes live on ritikmahajan.dev immediately
 ```
 
-Deployment, local setup and installer hosting are documented in `docs/DEPLOYMENT.md`, `docs/LOCAL-DEVELOPMENT.md` and `docs/INSTALLER-HOSTING.md`. Never deploy unless asked.
+Deployment, local setup and installer hosting are documented in `docs/DEPLOYMENT.md`, `docs/LOCAL-DEVELOPMENT.md`, `docs/INSTALLER-HOSTING.md` (Open-Pane) and `docs/INSTALLER-HOSTING-INTERVIEW-PILOT-AI.md`. Never deploy unless asked.
 
 The project has no linter and no test suite. `npm run build` is the only correctness check, because `tsc -b` fails on type errors and unused variables.
 
