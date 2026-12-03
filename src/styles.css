@@ -221,3 +221,53 @@ h1 em { color: var(--rust); font-weight: 400; }
   .project-page-footer { min-height: 76px; }
   .project-page-footer > a:last-child { font-size: 8px; }
 }
+
+/* Project pages: sourced detail lists and desktop downloads */
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.project-story-points { display: grid; gap: 10px; max-width: 720px; margin: 24px 0 0; padding: 0; list-style: none; }
+.project-story-points li { position: relative; padding-left: 18px; color: #62635b; font-size: 13px; line-height: 1.7; }
+.project-story-points li::before { position: absolute; left: 0; color: var(--rust); content: "—"; }
+.download-section { display: grid; grid-template-columns: minmax(150px,.32fr) 1fr; gap: clamp(32px,7vw,110px); padding: 86px 0 90px; border-bottom: 1px solid var(--line); scroll-margin-top: 24px; }
+.download-section h2 { margin: 0; font: 400 clamp(30px,4vw,48px)/1.1 var(--display); letter-spacing: -.03em; }
+.download-section h2 em { color: var(--rust); font-weight: 400; }
+.download-intro { max-width: 720px; margin: 20px 0 0; color: #62635b; font-size: 14px; line-height: 1.9; }
+.download-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0; margin: 40px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.download-card { position: relative; display: flex; flex-direction: column; gap: 8px; min-height: 230px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: rgba(230,224,211,.35); }
+.download-platform { color: var(--rust); font: 9px var(--mono); letter-spacing: .09em; text-transform: uppercase; }
+.download-card h3 { margin: 6px 0 0; font: 400 24px/1.15 var(--display); letter-spacing: -.02em; }
+.download-card p { margin: 0; color: #62635b; font-size: 12px; line-height: 1.7; }
+.download-arch { position: absolute; top: 22px; right: 22px; color: var(--muted); font: 9px var(--mono); letter-spacing: .06em; }
+.download-button { margin-top: auto; gap: 18px; }
+.download-pending { margin-top: auto; padding: 14px 0 0; border-top: 1px dashed var(--line); color: var(--muted); font: 9px var(--mono); letter-spacing: .09em; text-transform: uppercase; }
+.download-notes { margin-top: 54px; }
+.download-notes dl { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 40px; margin: 0; }
+.download-notes dt { font: 400 20px/1.2 var(--display); }
+.download-notes dd { margin: 8px 0 0; color: #62635b; font-size: 12px; line-height: 1.8; }
+@media (max-width: 680px) {
+  .download-section { display: block; padding: 62px 0; }
+  .download-section .section-index { margin-bottom: 28px; }
+  .download-card { min-height: 0; }
+  .download-button { margin-top: 14px; }
+  .download-pending { margin-top: 10px; }
+  .download-notes dl { grid-template-columns: 1fr; }
+}
+
+/* Project pages: "try it" steps and command blocks */
+.try-section > div { min-width: 0; }
+.try-source { margin-top: 28px; }
+.try-source .download-pending { display: inline-block; margin: 0; padding: 12px 0 0; }
+.try-steps { display: grid; gap: 0; margin: 40px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.try-steps > li { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 16px; padding: 28px 0; border-bottom: 1px solid var(--line); }
+.try-step-number { padding-top: 6px; color: var(--rust); font: 10px var(--mono); }
+.try-steps h3 { margin: 0; font: 400 24px/1.15 var(--display); letter-spacing: -.02em; }
+.try-steps p { max-width: 720px; margin: 10px 0 0; color: #62635b; font-size: 13px; line-height: 1.8; }
+.code-block { max-width: 820px; margin: 16px 0 0; padding: 16px 18px; overflow-x: auto; border: 1px solid var(--line); background: var(--paper-deep); color: var(--ink); font: 12px/1.7 var(--mono); white-space: pre; }
+.code-block:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
+.try-sample { margin: 54px 0 0; }
+.try-sample figcaption { color: var(--muted); font: 9px var(--mono); letter-spacing: .09em; text-transform: uppercase; }
+.code-output { max-width: none; border-left: 3px solid var(--green); font-size: 11px; }
+@media (max-width: 680px) {
+  .try-steps > li { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 24px 0; }
+  .code-block { padding: 14px; font-size: 11px; }
+  .code-output { font-size: 10px; }
+}

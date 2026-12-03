@@ -1,0 +1,13 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "ritikmahajan",
+  // The Cloudflare account that owns this Worker and the ritikmahajan.dev domain.
+  // Pinned so a deploy fails loudly instead of creating a stray copy of the Worker
+  // when Wrangler is logged into a different account. See docs/DEPLOYMENT.md.
+  "account_id": "4ef83d06e90fc1195c23bddccc5e13b1",
+  "compatibility_date": "2026-11-24",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

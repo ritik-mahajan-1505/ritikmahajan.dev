@@ -19,24 +19,21 @@ The page is responsive, uses semantic HTML, includes keyboard skip navigation an
 
 ```bash
 npm install
-npm run dev
+npm run dev        # http://localhost:5173
 ```
 
-Create a production build with:
+The full guide, including how to check the production build exactly as Cloudflare serves it, is in [docs/LOCAL-DEVELOPMENT.md](docs/LOCAL-DEVELOPMENT.md).
+
+## Deploy
+
+The site is served by a Cloudflare Worker named `ritikmahajan`, using static assets from `dist/`, on the custom domain `ritikmahajan.dev`. To publish a change:
 
 ```bash
-npm run build
-npm run preview
+npx wrangler@4 whoami   # must be the account in wrangler.jsonc
+npm run deploy          # builds, then uploads dist/ with Wrangler
 ```
 
-## Cloudflare Pages
-
-- Framework preset: **Vite**
-- Build command: `npm run build`
-- Build output directory: `dist`
-- Production branch: `main`
-
-Connect the Git repository in Cloudflare Pages when ready. The repository has not been deployed as part of this implementation.
+Read [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) before the first deploy. It covers account setup, the domain, how to verify a deploy and how to roll back.
 
 ## Project content model
 
