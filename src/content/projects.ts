@@ -89,8 +89,10 @@ export const projects: ProjectSummary[] = [
           href: "https://github.com/ritik-mahajan-1505/interview-pilot-ai-releases/releases/latest/download/interview-pilot-ai-windows.exe" },
         { platform: "macOS", format: "Apple Silicon (.dmg)", arch: "arm64", requirement: "M-series Macs" },
         { platform: "macOS", format: "Intel (.dmg)", arch: "x64", requirement: "Intel Macs" },
-        { platform: "Linux", format: "Debian package (.deb)", arch: "x64", requirement: "Ubuntu, Debian and derivatives" },
-        { platform: "Linux", format: "AppImage", arch: "x64", requirement: "Most distributions, no installation" }
+        { platform: "Linux", format: "Debian package (.deb)", arch: "x64", requirement: "Ubuntu, Debian and derivatives",
+          href: "https://github.com/ritik-mahajan-1505/interview-pilot-ai-releases/releases/latest/download/interview-pilot-ai-linux-x64.deb" },
+        { platform: "Linux", format: "AppImage", arch: "x64", requirement: "Most distributions, no installation",
+          href: "https://github.com/ritik-mahajan-1505/interview-pilot-ai-releases/releases/latest/download/interview-pilot-ai-linux-x64.AppImage" }
       ],
       notes: [
         { heading: "Windows", copy: "If SmartScreen shows \u201cWindows protected your PC\u201d, choose More info \u2192 Run anyway. Windows 7 and 8 aren\u2019t supported." },
